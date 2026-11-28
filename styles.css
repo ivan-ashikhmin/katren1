@@ -12,15 +12,15 @@ body {
 }
 
 .big-checkbox {
-    width: 30px;
-    height: 30px;
+    width: 50px;
+    height: 50px;
     cursor: pointer;
 }
 
 input[type="checkbox"] {
     appearance: none;
-    width: 20px;
-    height: 20px;
+    width: 30px;
+    height: 30px;
     border: 2px solid #333;
     border-radius: 4px;
     cursor: pointer;
@@ -56,20 +56,4 @@ p {
 
 span {
     margin-left: 30px;
-}
-
-text {
-    font-size: 25px;
-}
-
-
-
-
-#main {
-    background-color: darkolivegreen;
-    max-width: 500px;
-    margin-left: auto;
-    margin-right: auto;
-    border: solid 3px mintcream;
-    border-radius: 10px;
 }
