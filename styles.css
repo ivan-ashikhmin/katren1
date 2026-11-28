@@ -1,0 +1,71 @@
+h1 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin: 10px;
+    padding: 5px;
+}
+
+body {
+    background: black no-repeat;
+    font-family: 'Times New Roman', sans-serif;
+    color: white;
+}
+
+.big-checkbox {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #333;
+    border-radius: 4px;
+    cursor: pointer;
+
+    background-color: red;
+    display: inline-grid;
+    place-content: center;
+}
+
+input[type="checkbox"]:checked {
+    background-color: #44f36d;
+    border: 2px solid #333;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    /* Vertically centers the box and text */
+    gap: 8px;
+    /* Adds clean spacing between them */
+    cursor: pointer;
+    /* Makes the whole row clickable */
+}
+
+.checkbox-container input[type="checkbox"] {
+    margin: 0;
+    /* Removes default browser margins that cause misalignment */
+}
+
+p {
+    font-size: 18px;
+}
+
+span {
+    margin-left: 30px;
+}
+
+
+
+
+#main {
+    background-color: darkolivegreen;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    border: solid 3px mintcream;
+    border-radius: 10px;
+}
