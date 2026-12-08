@@ -66,3 +66,10 @@ h3 {
     margin-bottom: 0;
     /* Narrows space below the heading */
 }
+
+a,
+a:visited,
+a:hover,
+a:active {
+    color: inherit;
+}
